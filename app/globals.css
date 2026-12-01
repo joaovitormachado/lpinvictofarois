@@ -290,3 +290,19 @@ footer p+p{margin-top:8px}
 .legal ul{margin:0 0 12px 22px}
 .legal li{margin-bottom:6px}
 .legal a{color:var(--amber)}
+
+/* Hero: farol antes/depois no lugar do leque de PDFs */
+.stage.lampstage{height:auto;max-width:560px;aspect-ratio:4/3;display:block}
+.lampstage .glow{left:50%;bottom:auto;top:50%;width:92%;height:92%;margin:0;transform:translate(-50%,-50%);opacity:.5;filter:blur(18px)}
+.lampstage .lamp{position:relative;z-index:1;display:block;width:100%;height:auto;filter:drop-shadow(0 26px 34px rgba(0,0,0,.55));animation:lampin .9s ease-out both,lampfloat 7s ease-in-out 1s infinite}
+.lampstage .tag{position:absolute;z-index:2;font:700 11px var(--display);letter-spacing:.16em;text-transform:uppercase;padding:6px 11px;border-radius:999px;backdrop-filter:blur(6px)}
+.lampstage .t-a{left:2%;bottom:20%;background:rgba(11,13,17,.72);color:var(--mute);border:1px solid var(--line)}
+.lampstage .t-d{right:3%;top:10%;background:var(--cta);color:#031219}
+.lampstage .chip5{position:absolute;z-index:2;left:50%;bottom:-6px;transform:translateX(-50%);display:flex;align-items:baseline;gap:10px;white-space:nowrap;background:rgba(18,22,29,.88);border:1px solid var(--line);border-radius:999px;padding:9px 18px;backdrop-filter:blur(8px);box-shadow:0 10px 26px rgba(0,0,0,.4)}
+.lampstage .chip5 b{font:700 15px var(--display);color:var(--amber);letter-spacing:.04em}
+.lampstage .chip5 span{font-size:12.5px;color:var(--mute)}
+@keyframes lampin{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes lampfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.lampstage .lamp{animation:none}}
+@media(min-width:760px){.hero .wrap{grid-template-columns:1.05fr .95fr}.lampstage{max-width:600px}}
+@media(max-width:759px){.lampstage{max-width:440px;margin-top:6px}.lampstage .chip5{padding:8px 14px}.lampstage .chip5 span{font-size:11.5px}}
