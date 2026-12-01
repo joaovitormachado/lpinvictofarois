@@ -267,7 +267,7 @@ footer p+p{margin-top:8px}
 .mod.bonus{position:relative;border-color:var(--amber);box-shadow:0 0 40px rgba(43,168,230,.12)}
 .mod.bonus .tagb{position:absolute;top:16px;right:16px;background:var(--cta);color:#031219;font:800 11px var(--body);letter-spacing:.08em;padding:4px 10px;border-radius:6px}
 .mod.bonus i.gift{font-size:17px;background:linear-gradient(135deg,#ff8a5c,#ff4d4d)}
-@media(min-width:760px){.mods{grid-template-columns:repeat(3,1fr);gap:16px}.mod.bonus{grid-column:2/3}}
+@media(min-width:760px){.mods{grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}}
 
 /* ---- mobile polish ---- */
 @media(max-width:759px){
