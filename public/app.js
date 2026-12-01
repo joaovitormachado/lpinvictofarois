@@ -1,7 +1,7 @@
 
 (function(){
   /* ===== CONFIGURAÇÃO ===== */
-  var CHECKOUT_URL = "https://pay.kiwify.com.br/7VA466K";        /* link do checkout (Hotmart, Kiwify, Eduzz...) */
+  var CHECKOUT_URL = "https://pay.kiwify.com.br/h3BNx5J";        /* link do checkout (Hotmart, Kiwify, Eduzz...) */
   var LOGO_IMG     = "";        /* logo oficial da Invicto (PNG transparente) */
   var OWNERS_IMG   = "/img/img-1.jpg";        /* foto dos donos */
   var BA_IMGS      = [["/img/img-2.jpg", "/img/img-3.jpg"], ["/img/img-4.jpg", "/img/img-5.jpg"]];        /* DEMONSTRAÇÃO (imagem gerada por IA): troque pela foto real da Invicto: [[antes, depois]] */
