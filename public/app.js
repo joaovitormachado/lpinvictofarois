@@ -17,8 +17,6 @@
   }
   buy.forEach(function(a){ a.addEventListener('click',function(){ track('InitiateCheckout'); }); });
 
-  document.getElementById('hideTodo').addEventListener('click',function(){ document.body.classList.add('hide-todo'); });
-
   if(LOGO_IMG){ document.getElementById('logo').innerHTML='<img src="'+LOGO_IMG+'" alt="Invicto Estética Automotiva">'; }
   if(OWNERS_IMG){ document.getElementById('owners').innerHTML='<img src="'+OWNERS_IMG+'" alt="Lucas e Cecília, donos da Invicto Estética Automotiva">'; }
 

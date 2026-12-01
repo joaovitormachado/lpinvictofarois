@@ -28,11 +28,6 @@ section{padding:64px 0}
 .eyebrow{font:600 13px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin-bottom:14px;display:block}
 
 /* marcações de rascunho */
-.draft{background:#2a2410;color:#ffe9a6;font-size:13px;line-height:1.4;padding:8px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;text-align:center}
-.draft button{font:600 12px var(--body);color:#ffe9a6;background:transparent;border:1px solid #ffe9a6;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
-.todo{padding:0 3px;outline:1.5px dashed #ffd24a;outline-offset:2px;background:rgba(255,210,74,.12);border-radius:4px}
-.hide-todo .todo{outline:none;background:none}
-.hide-todo .draft{display:none}
 
 .top{background:var(--cta);color:#031219;text-align:center;font-size:14px;font-weight:600;line-height:1.35;padding:9px 16px}
 
@@ -64,7 +59,6 @@ section{padding:64px 0}
 .svc div::before{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(43,168,230,.35),transparent 70%)}
 .svc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .svc span{position:relative;font:700 15px var(--display);letter-spacing:.06em;text-transform:uppercase;text-shadow:0 1px 8px #000}
-.svc .todo-in{position:absolute;top:10px;left:10px;font:600 11px var(--body);color:#ffe9a6}
 .ig{display:inline-block;margin-top:18px;color:var(--amber);font-weight:600;text-underline-offset:4px}
 .owners{aspect-ratio:1/1;max-width:340px;width:100%;margin-inline:auto;border-radius:16px;overflow:hidden;border:1px solid rgba(43,168,230,.4);box-shadow:0 0 60px rgba(43,168,230,.15)}
 .owners img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
@@ -272,7 +266,6 @@ footer p+p{margin-top:8px}
 /* ---- mobile polish ---- */
 @media(max-width:759px){
   section{padding:48px 0}
-  .draft button{font-size:13px;min-height:44px;padding:10px 16px}
   .logo small{font-size:11px}
   .pdf b{font-size:12px}
   .ig{padding:12px 0;margin-top:8px;min-height:44px}
