@@ -451,3 +451,38 @@ a.ig:hover{transform:translateY(-2px)}
 a.ig svg{width:20px;height:20px;flex:none}
 a.ig .arr{width:16px;height:16px;opacity:.85}
 @media(max-width:759px){a.ig{display:flex;justify-content:center;padding:13px 16px;margin-top:16px}}
+
+/* Por que farol (cards redesenhados) */
+.why5{display:grid;grid-template-columns:1fr;gap:12px;margin-top:6px}
+.wc{position:relative;overflow:hidden;min-width:0;display:flex;gap:14px;align-items:flex-start;padding:18px 16px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(160deg,#171c25,#10141a)}
+.wc>div{min-width:0}
+.wc h3{margin:0 0 6px;font:700 17px/1.25 var(--display)}
+.wc p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.55}
+.wi{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#52c6ff;background:linear-gradient(145deg,rgba(82,198,255,.2),rgba(31,147,208,.08));box-shadow:inset 0 0 0 1px rgba(82,198,255,.35)}
+.wi svg{width:24px;height:24px}
+.wn{position:absolute;right:14px;top:8px;font:800 34px/1 var(--display);color:rgba(255,255,255,.05);letter-spacing:-.02em}
+.wc.hot{border-color:rgba(82,198,255,.45);background:linear-gradient(160deg,#16222d,#10161d);box-shadow:0 10px 30px rgba(31,147,208,.15)}
+.wc.hot h3{color:#7fd4ff}
+@media(min-width:760px){
+  .why5{grid-template-columns:repeat(6,1fr);gap:16px}
+  .wc{grid-column:span 2;flex-direction:column;gap:14px;padding:24px 22px}
+  .wc:nth-child(n+4){grid-column:span 3}
+  .wc h3{font-size:18px}.wc p{font-size:15px}
+  .wn{font-size:44px;right:18px;top:12px}
+}
+
+/* Simulação de faturamento */
+.tbl-h{text-align:center}
+.sim{display:grid;grid-template-columns:1fr;gap:14px;margin:18px auto 0;max-width:880px}
+.sc{position:relative;overflow:hidden;border-radius:20px;padding:22px 20px;border:1px solid var(--line);background:linear-gradient(160deg,#171c25,#10141a)}
+.sc.top{border-color:rgba(82,198,255,.5);background:linear-gradient(160deg,#16253350,#0f171f),linear-gradient(160deg,#16222d,#10161d);box-shadow:0 14px 40px rgba(31,147,208,.2)}
+.sc-tag{display:inline-block;font:700 11px var(--display);letter-spacing:.14em;text-transform:uppercase;padding:5px 11px;border-radius:999px;color:var(--mute);background:rgba(255,255,255,.06)}
+.sc.top .sc-tag{color:#031219;background:var(--cta)}
+.sc-eq{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:16px 0 18px;color:var(--mute);font-size:14px;line-height:1.25}
+.sc-n{font:800 26px var(--display);color:var(--ink);white-space:nowrap}
+.sc-x{font:700 20px var(--display);color:var(--amber)}
+.sc-res{border-top:1px dashed rgba(255,255,255,.14);padding-top:16px}
+.sc-res small{display:block;font:600 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.sc-res strong{display:block;font:800 clamp(38px,9vw,52px)/1 var(--display);color:#52c6ff;letter-spacing:-.02em;text-shadow:0 0 28px rgba(82,198,255,.35)}
+@media(min-width:760px){.sim{grid-template-columns:1fr 1fr;gap:18px}.sc{padding:26px 24px}}
+.sc.top{text-align:left;position:relative;top:auto}
