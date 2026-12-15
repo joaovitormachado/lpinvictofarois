@@ -376,3 +376,11 @@ footer p+p{margin-top:8px}
   .step p,.steps p{font-size:14px}
   .step h3,.steps h3{font-size:15px}
 }
+
+/* Seção "O que você vai aprender": só os títulos das guias */
+.mods .mod{display:flex;align-items:center;gap:14px;padding:16px 18px}
+.mods .mod i{margin:0;flex:none}
+.mods .mod h3{margin:0;font-size:15px;line-height:1.3;text-transform:none;letter-spacing:0}
+.mods .mod.bonus .tagb{top:-10px;right:14px}
+@media(min-width:760px){.mods .mod h3{font-size:16px}.mods .mod{min-height:92px}}
+.mods .mod h3{text-wrap:balance;max-width:none}
