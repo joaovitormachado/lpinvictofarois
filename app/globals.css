@@ -388,3 +388,34 @@ footer p+p{margin-top:8px}
 /* Selo de garantia */
 svg.seal{display:block;width:200px;height:200px;margin:0 auto 18px;font-size:0;filter:drop-shadow(0 12px 28px rgba(43,168,230,.35))}
 @media(max-width:759px){svg.seal{width:132px;height:132px;margin-bottom:12px}}
+
+/* Cards das guias (redesenho) */
+.mods{gap:14px}
+.mods .mod{position:relative;display:flex;align-items:center;gap:16px;padding:20px 20px 20px 22px;background:linear-gradient(160deg,#18202c,#0f131a);border:1px solid rgba(255,255,255,.09);border-radius:16px;overflow:visible;transition:transform .22s,border-color .22s,box-shadow .22s}
+.mods .mod::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:0 3px 3px 0;background:var(--cta)}
+.mods .mod:hover{transform:translateY(-3px);border-color:rgba(43,168,230,.55);box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 0 1px rgba(43,168,230,.15)}
+.mods .mod .ico{flex:none;width:50px;height:50px;border-radius:14px;display:grid;place-items:center;color:#031219;background:var(--cta);box-shadow:0 8px 20px rgba(43,168,230,.3),inset 0 1px 0 rgba(255,255,255,.35)}
+.mods .mod .ico svg{width:26px;height:26px}
+.mods .mod .ico.gift{background:linear-gradient(135deg,#ffb35c,#ff5d4d);box-shadow:0 8px 20px rgba(255,100,70,.3),inset 0 1px 0 rgba(255,255,255,.35)}
+.mods .mod h3{margin:0;font:700 16px/1.3 var(--body);text-transform:none;letter-spacing:0;color:var(--ink);text-wrap:balance}
+.mods .mod h3 small{display:block;font:700 11px var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin-bottom:5px}
+.mods .mod.bonus{border-color:rgba(43,168,230,.6);background:linear-gradient(160deg,#16293a,#0f1722);box-shadow:0 0 44px rgba(43,168,230,.14)}
+.mods .mod.bonus h3 small{color:#ff9d6b}
+.mods .mod.bonus .tagb{top:-11px;right:16px}
+
+/* 3 benefícios abaixo dos cards */
+.perks{display:grid;gap:12px;max-width:none!important;margin:30px auto 0!important}
+.perk{display:flex;align-items:center;gap:14px;padding:16px 18px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:16px;text-align:left}
+.perk .pi{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:var(--amber);background:rgba(43,168,230,.12);border:1px solid rgba(43,168,230,.35)}
+.perk .pi svg{width:24px;height:24px}
+.perk strong{display:block;font:700 15px var(--body);color:var(--ink)}
+.perk span:not(.pi){display:block;font-size:13.5px;line-height:1.4;color:var(--mute);margin-top:2px}
+@media(min-width:760px){
+  .mods .mod h3{font-size:17px}
+  .perks{grid-template-columns:repeat(3,1fr);gap:16px}
+  .perk{flex-direction:column;text-align:center;padding:22px 18px;gap:12px}
+  .perk .pi{width:54px;height:54px}
+}
+@media(max-width:759px){.mods .mod{padding:16px 16px 16px 20px;gap:14px}.mods .mod .ico{width:44px;height:44px}.mods .mod h3{font-size:15px}}
+.perks .perk>div{display:block;background:none;border:0;border-radius:0;padding:0;margin:0;min-width:0;flex:1 1 auto}
+@media(min-width:760px){.perks .perk>div{flex:none}}
