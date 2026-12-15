@@ -384,3 +384,7 @@ footer p+p{margin-top:8px}
 .mods .mod.bonus .tagb{top:-10px;right:14px}
 @media(min-width:760px){.mods .mod h3{font-size:16px}.mods .mod{min-height:92px}}
 .mods .mod h3{text-wrap:balance;max-width:none}
+
+/* Selo de garantia */
+svg.seal{display:block;width:200px;height:200px;margin:0 auto 18px;font-size:0;filter:drop-shadow(0 12px 28px rgba(43,168,230,.35))}
+@media(max-width:759px){svg.seal{width:132px;height:132px;margin-bottom:12px}}
