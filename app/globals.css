@@ -486,3 +486,37 @@ a.ig .arr{width:16px;height:16px;opacity:.85}
 .sc-res strong{display:block;font:800 clamp(38px,9vw,52px)/1 var(--display);color:#52c6ff;letter-spacing:-.02em;text-shadow:0 0 28px rgba(82,198,255,.35)}
 @media(min-width:760px){.sim{grid-template-columns:1fr 1fr;gap:18px}.sc{padding:26px 24px}}
 .sc.top{text-align:left;position:relative;top:auto}
+
+/* Otimização mobile (compacta a página) */
+@media(max-width:759px){
+  section{padding:28px 0!important}
+  .head{margin-bottom:16px}
+  .head .lead{font-size:15px;line-height:1.5}
+  /* guias */
+  .mods .mod{padding:12px 14px!important;gap:12px!important}
+  .mods .mod .ico{width:42px!important;height:42px!important;border-radius:12px!important}
+  .mods .mod h3{font-size:15px!important;line-height:1.25}
+  .mods{gap:8px!important}
+  /* 3 benefícios em linha */
+  .perks{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:8px!important;margin-top:14px!important}
+  .perks .perk{flex-direction:column!important;text-align:center;align-items:center;gap:6px!important;padding:12px 6px!important}
+  .perks .perk .pi{width:36px!important;height:36px!important}
+  .perks .perk strong{font-size:13px!important;line-height:1.2;display:block}
+  .perks .perk>div>span{display:none!important}
+  /* por que farol */
+  .why5{gap:8px}
+  .wc{padding:14px 14px;gap:12px}
+  .wc .wi{width:40px;height:40px;border-radius:12px}.wc .wi svg{width:20px;height:20px}
+  .wc h3{font-size:15.5px;margin-bottom:4px}.wc p{font-size:14px;line-height:1.5}
+  .wn{display:none}
+  /* simulação */
+  .sim{gap:10px}.sc{padding:16px 16px}
+  .sc-eq{margin:12px 0 12px}.sc-n{font-size:22px}
+  .sc-res{padding-top:12px}.sc-res strong{font-size:36px}
+  /* antes e depois */
+  .cmp.tall{aspect-ratio:4/3}
+  /* garantia */
+  svg.seal{width:140px!important}
+  /* depoimentos / textos */
+  .tbl-n{font-size:15px}
+}
